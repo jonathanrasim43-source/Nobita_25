@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Jonathan — Portfolio</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header class="nav-wrap">
+            <nav class="nav container">
+                <a class="brand" href="#">Jonathan</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section id="home" class="hero">
+                <div class="container hero-inner">
+                    <div class="hero-text">
+                        <h1>Hi, I'm Jonathan.</h1>
+                        <p class="lead">I build beautiful interfaces and solve problems with clean code.</p>
+                        <div class="cta">
+                            <a class="btn primary" href="#projects">See my work</a>
+                            <a class="btn" href="#contact">Contact me</a>
+                        </div>
+                    </div>
+                    <div class="hero-card">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="g" x1="0" x2="1">
+                                    <stop offset="0" stop-color="#8E2DE2" />
+                                    <stop offset="1" stop-color="#4A00E0" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="0" y="0" width="200" height="200" rx="20" fill="url(#g)" />
+                        </svg>
+                        <p class="card-caption">Designer & Developer</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="section">
+                <div class="container">
+                    <h2>About</h2>
+                    <p class="muted">I’m Jonathan — a front-end developer focused on crafting fast, accessible, and delightful user experiences. I enjoy working across the full stack and learning new tools.</p>
+                </div>
+            </section>
+
+            <section id="projects" class="section">
+                <div class="container">
+                    <h2>Projects</h2>
+                    <div class="grid projects-grid">
+                        <article class="card reveal">
+                            <h3>Project Alpha</h3>
+                            <p>Responsive web app with real-time features and clean UI.</p>
+                            <a class="link" href="#">View</a>
+                        </article>
+                        <article class="card reveal">
+                            <h3>Design System</h3>
+                            <p>Reusable components, tokens, and accessible patterns.</p>
+                            <a class="link" href="#">View</a>
+                        </article>
+                        <article class="card reveal">
+                            <h3>Mini Game</h3>
+                            <p>Interactive web game built with performant canvas rendering.</p>
+                            <a class="link" href="#">View</a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="section">
+                <div class="container">
+                    <h2>Contact</h2>
+                    <p class="muted">Want to work together or say hi? Send a message — I’ll reply.</p>
+                    <form id="contactForm" class="contact-form">
+                        <input name="name" placeholder="Your name" required />
+                        <input name="email" type="email" placeholder="Email" required />
+                        <textarea name="message" rows="5" placeholder="Message"></textarea>
+                        <div class="form-actions">
+                            <button type="submit" class="btn primary">Send</button>
+                            <a class="btn" href="mailto:jonathan@example.com">Email me</a>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container">© Jonathan — Built with care.</div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
